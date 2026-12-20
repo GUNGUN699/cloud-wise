@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CloudWise
 
-## Getting Started
+Cloud service recommendation, monthly cost estimator, and 24-hour elasticity simulator built with **Next.js**, **Neon Postgres**, **Recharts**, and **Lucide Icons**.
 
-First, run the development server:
+## Student Details
+- **Name:** Gungun Kumari
+- **Roll Number:** 2500320100515
+- **Problem Statement:** CloudWise – Service Model Recommendation, Cost Comparison & Elasticity Simulation
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Live Links
+- **Live App:** https://cloud-wise-kappa.vercel.app/
+- **Health Endpoint:** https://cloud-wise-kappa.vercel.app/health
+- **GitHub Repo:** https://github.com/GUNGUN699/cloud-wise
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
+- **Service & Deployment Recommendation:** Suggests `IaaS` / `PaaS` / `SaaS` and `Public` / `Hybrid` based on active users, OS-level control needs, and campus data residency constraints.
+- **Cost Comparison (INR / 30 days):** Compares On-Demand IaaS, Reserved IaaS, PaaS App Instances, SaaS Subscription, and On-Premise Server costs (Compute + Storage + Egress).
+- **24-Hour Elasticity Simulation:** Interactive chart comparing fixed peak provisioning vs. elastic auto-scaling, along with waste avoided (%) and estimated monthly savings.
+- **Persistent Scenarios:** Saves workload simulations directly to **Neon Postgres** via `/api/scenarios`.
+- **Health Check Endpoint:** Exposes project metadata (`roll_no`, `problem`, `commit`) at `/health`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
+- **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS
+- **Charts & Icons:** Recharts, Lucide React
+- **Backend:** Next.js Route Handlers (`/api/estimate`, `/api/scenarios`, `/health`)
+- **Database:** Neon Serverless Postgres (`@neondatabase/serverless`)
+- **Deployment:** Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## API Endpoints
+| Endpoint | Method | Description |
+| --- | --- | --- |
+| `/health` | `GET` | Returns project health & submission metadata |
+| `/api/estimate` | `POST` | Computes recommendation, cost table, and 24-hour elasticity data |
+| `/api/scenarios` | `GET` | Fetches saved scenarios from Neon Postgres |
+| `/api/scenarios` | `POST` | Saves a new workload scenario to Neon Postgres |
 
-## Learn More
+## Local Setup
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/GUNGUN699/cloud-wise.git](https://github.com/GUNGUN699/cloud-wise.git)
+   cd cloud-wise
