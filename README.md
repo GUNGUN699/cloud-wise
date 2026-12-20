@@ -57,3 +57,21 @@ Cloud service recommendation, monthly cost estimator, and 24-hour elasticity sim
                        ▼ (DATABASE_URL)
           [ Neon Serverless Postgres ]
               (Stores Saved Scenarios)
+
+              Cloud Services Used for Each Layer
+Frontend & Hosting: Vercel (Next.js App Router, React, TypeScript, Tailwind CSS, Recharts)
+
+Backend / API Layer: Vercel Serverless Functions (Next.js Route Handlers: /api/estimate, /api/scenarios, /health)
+
+Database Layer: Neon Serverless PostgreSQL (@neondatabase/serverless)
+
+Version Control & CI/CD: GitHub (auto-deploys to Vercel on push)
+
+Test Login for Evaluators
+Not required — the application is publicly accessible without authentication so evaluators can directly test all features and save scenarios.
+
+Declaration of AI Tools Used
+I used Google Gemini for assistance with code debugging, Vercel/Neon deployment steps, API testing guidance, and formatting the README documentation. All final code review, integration, testing, and deployment were carried out by me.
+
+Declaration of Own Work
+I, Gungun Kumari (Roll No: 2500320100515), declare that the CloudWise project submitted here is my own work, built, tested, and deployed by me for this assignment.
