@@ -40,3 +40,20 @@ Cloud service recommendation, monthly cost estimator, and 24-hour elasticity sim
    ```bash
    git clone [https://github.com/GUNGUN699/cloud-wise.git](https://github.com/GUNGUN699/cloud-wise.git)
    cd cloud-wise
+
+   ## Architecture Diagram
+
+```text
+[ User / Evaluator Browser ]
+            │
+            ▼ (HTTPS)
+[ Vercel Edge & Serverless Platform ]
+   ├── Next.js Frontend (React, Tailwind CSS, Recharts)
+   └── Next.js API Routes
+          ├── GET  /health         (Metadata & Health Check)
+          ├── POST /api/estimate   (Recommendation, Cost & Elasticity Engine)
+          └── GET/POST /api/scenarios
+                       │
+                       ▼ (DATABASE_URL)
+          [ Neon Serverless Postgres ]
+              (Stores Saved Scenarios)
