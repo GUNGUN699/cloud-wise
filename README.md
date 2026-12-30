@@ -1,4 +1,4 @@
-# CloudWise 
+# CloudWise
 
 Cloud service recommendation, monthly cost estimator, and 24-hour elasticity simulator built with **Next.js**, **Neon Postgres**, **Recharts**, and **Lucide Icons**.
 
