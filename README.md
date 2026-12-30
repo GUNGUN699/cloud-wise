@@ -1,6 +1,6 @@
 # CloudWise
 
-Cloud service recommendation, monthly cost estimator, and 24-hour elasticity simulator built with **Next.js**, **Neon Postgres**, **Recharts**, and **Lucide Icons**.
+Cloud service recommendation , monthly cost estimator, and 24-hour elasticity simulator built with **Next.js**, **Neon Postgres**, **Recharts**, and **Lucide Icons**.
 
 ## Student Details
 - **Name:** Gungun Kumari
